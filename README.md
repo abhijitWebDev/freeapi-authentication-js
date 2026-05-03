@@ -45,6 +45,10 @@ npx serve .
 python3 -m http.server
 ```
 
+## Live Demo
+
+[https://freeapi-authentication-js.vercel.app/](https://freeapi-authentication-js.vercel.app/)
+
 ## Deployment
 
 Deploy to Vercel by importing the repository. No configuration needed — Vercel auto-detects it as a static site.
